@@ -2,8 +2,6 @@
 
 > **Enterprise-grade AI Analytics Platform** — natural language to SQL, agentic workflows, RAG pipelines, security scanning, observability, and Kubernetes deployment. Built by an AI Platform Engineer targeting FAANG-level production systems.
 
-![CI](https://github.com/keerthireddy/ai-analytics-platform/actions/workflows/ci.yml/badge.svg)
-![Security](https://github.com/keerthireddy/ai-analytics-platform/actions/workflows/semgrep.yml/badge.svg)
 ![Docker](https://img.shields.io/badge/docker-ready-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
